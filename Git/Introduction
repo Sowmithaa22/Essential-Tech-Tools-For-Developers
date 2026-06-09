@@ -25,3 +25,4 @@ git commit -a -m "msg" // only tracked changes
     The repository stores all your project's history and versions.
 
 git log // commit history
+git log --oneline // shorter commit
