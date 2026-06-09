@@ -26,3 +26,6 @@ git commit -a -m "msg" // only tracked changes
 
 git log // commit history
 git log --oneline // shorter commit
+
+git log --stat
+         to see which files were changed in each commit.
