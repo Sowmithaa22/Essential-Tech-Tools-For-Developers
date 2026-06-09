@@ -1,0 +1,11 @@
+
+The staging environment (or staging area) is like a waiting room for your changes.
+
+You use it to tell Git exactly which files you want to include in your next commit.
+
+
+git add index.html
+
+git add --all (or) git add -A
+
+git restore --staged index.html // to restore and unstage
