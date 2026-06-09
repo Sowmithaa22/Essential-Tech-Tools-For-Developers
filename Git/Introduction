@@ -3,19 +3,25 @@ mkdir project // Create a project folder
 cd file // Navigate to the folder
 
 git init //Initialize a Git repository 
-Initialized empty Git repository in /Users/user/myproject/.git/
-Git creates a hidden folder called .git inside your project.
-This is where Git stores all the information it needs to track your files and history.
+    Initialized empty Git repository in /Users/user/myproject/.git/
+    Git creates a hidden folder called .git inside your project.
+    This is where Git stores all the information it needs to track your files and history.
 
 ls // list files in the directory
 
 git status //  Check which files are tracked
-- What is an Untracked File?
-An untracked file is any file in your project folder that Git is not yet tracking.
-- What is a Tracked File?
-A tracked file is a file that Git is watching for changes.
+    - What is an Untracked File?
+    An untracked file is any file in your project folder that Git is not yet tracking.
+    - What is a Tracked File?
+    A tracked file is a file that Git is watching for changes.
 
-To make a file tracked, you need to add it to the staging area
-A Git repository is a folder that Git tracks for changes.
-The repository stores all your project's history and versions.
+git commit -m "Msg describing your change"
+    A commit is like a save point in your project.
+    It records a snapshot of your files at a certain time, with a message describing what changed.
 
+git commit -a -m "msg" // only tracked changes
+    To make a file tracked, you need to add it to the staging area
+    A Git repository is a folder that Git tracks for changes.
+    The repository stores all your project's history and versions.
+
+git log // commit history
