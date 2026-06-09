@@ -1,0 +1,6 @@
+git config --global user.email "you@example.com" // to set up any name for all repositories
+- global (for all repos), local (only your current repo)
+
+git config --list
+- to see all the git settings
+
